@@ -1,0 +1,3 @@
+Hello! This is a test file for gzip compression.
+Line 2.
+Line 3.
